@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# 临时文件
+*.tmp
+*.log
+
+# 编译产物
+*.exe
+*.dll
+*.o
+*.obj
